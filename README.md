@@ -2,6 +2,9 @@
 All the assignements and homeworks are uploaded here for the BU MET CS 526 class.
 
 
+**Note: All the exercises require read_check.py for them to run**
+
+
 **Problem 1:**
 
 
