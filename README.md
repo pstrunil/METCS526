@@ -91,7 +91,7 @@ Each pass has to be stable since, after sorting by a digit, values with the same
 *python3 stable_matching.py badInput.txt*
 
 
-**See output: Example2.1 through Example2.3**
+**See output: Example3.1 through Example3.4**
 
 
 Data structures:
